@@ -5,7 +5,7 @@
 **品牌：关山阅（SEOGuan）**  
 **运营主体：广州知乎网络科技有限公司**  
 **官网：[www.seoguan.com](https://www.seoguan.com)**  
-**版本：1.1.1 · MIT许可**
+**版本：1.1.2 · MIT许可**
 
 ## 能完成什么
 
@@ -75,7 +75,7 @@ node server.mjs
 
 ## WorkBuddy 配置与兼容性
 
-市场包、npm 包和 MCP initialize 返回的 serverInfo.version 均为 1.1.1。
+市场包、npm 包和 MCP initialize 返回的 serverInfo.version 均为 1.1.2。
 市场包固定使用本仓库提交的归档，连接超时为 30000 毫秒。首次下载需要能访问 GitHub 和 npm 源，网络缓慢时可重试；不能把下载失败当作检查已完成。
 
 最低 WorkBuddy 版本保留为 5.0.0：mcp.json 使用 runtime.type=node 自动准备 Node.js，这是官方连接器文档标明从 v5.0.0 才支持的能力，并非任意提高门槛。官方说明：https://open.workbuddy.cn/docs/connector 。通用 MCP 客户端需要自行准备 Node.js 20 或以上。
