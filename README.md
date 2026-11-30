@@ -5,7 +5,7 @@
 **品牌：关山阅（SEOGuan）**  
 **运营主体：广州知乎网络科技有限公司**  
 **官网：[www.seoguan.com](https://www.seoguan.com)**  
-**版本：1.0.0 · MIT许可**
+**版本：1.1.1 · MIT许可**
 
 ## 能完成什么
 
@@ -72,3 +72,12 @@ node server.mjs
 ## 反馈与来源
 
 通过本仓库Issues反馈脱敏样例、预期与实际结果。不要公开账号密钥或客户隐私。业务规则来自关山阅已公开的URL映射检查和引用网址整理技能；本仓库为独立Node实现。使用官方`@modelcontextprotocol/sdk`，依赖许可随其软件包保留。
+
+## WorkBuddy 配置与兼容性
+
+市场包、npm 包和 MCP initialize 返回的 serverInfo.version 均为 1.1.1。
+市场包固定使用本仓库提交的归档，连接超时为 30000 毫秒。首次下载需要能访问 GitHub 和 npm 源，网络缓慢时可重试；不能把下载失败当作检查已完成。
+
+最低 WorkBuddy 版本保留为 5.0.0：mcp.json 使用 runtime.type=node 自动准备 Node.js，这是官方连接器文档标明从 v5.0.0 才支持的能力，并非任意提高门槛。官方说明：https://open.workbuddy.cn/docs/connector 。通用 MCP 客户端需要自行准备 Node.js 20 或以上。
+
+本地计算无需账号、API Key 或 OAuth，auth_mode 不设置，不需要向任何网站授权业务数据。本连接器仅提供检查工具与技术帮助，不附带课程、个人联系方式或二维码。

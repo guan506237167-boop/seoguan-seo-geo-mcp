@@ -1,15 +1,33 @@
 {
   "name": "seoguan-seo-geo-mcp",
-  "version": "1.0.0",
+  "version": "1.1.1",
   "description": "SEOGuan offline SEO redirect mapping and GEO source-ledger checks",
   "type": "module",
-  "bin": {"seoguan-seo-geo-mcp": "server.mjs"},
-  "files": ["server.mjs", "lib.mjs", "npm-shrinkwrap.json", "README.md", "LICENSE", "PRIVACY.md"],
-  "engines": {"node": ">=20"},
-  "scripts": {"test": "node --test test/*.test.mjs"},
-  "dependencies": {"@modelcontextprotocol/sdk": "1.32.2"},
+  "bin": {
+    "seoguan-seo-geo-mcp": "server.mjs"
+  },
+  "files": [
+    "server.mjs",
+    "lib.mjs",
+    "npm-shrinkwrap.json",
+    "README.md",
+    "LICENSE",
+    "PRIVACY.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2"
+  },
   "author": "关山阅（SEOGuan） / 广州知乎网络科技有限公司",
   "license": "MIT",
   "homepage": "https://www.seoguan.com",
-  "repository": {"type": "git", "url": "https://github.com/guan506237167-boop/seoguan-seo-geo-mcp.git"}
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/guan506237167-boop/seoguan-seo-geo-mcp.git"
+  }
 }
