@@ -1,11 +1,11 @@
-# 关山阅SEO/GEO数据检查连接器
+# 关靠谱SEO/GEO数据检查连接器
 
 把用户提供的URL映射和AI引用网址记录交给两个可实际调用的MCP工具，返回可核对的结构化检查结果。
 
-**品牌：关山阅（SEOGuan）**  
+**品牌：关靠谱（SEOGuan）**<br>
 **运营主体：广州知乎网络科技有限公司**  
 **官网：[www.seoguan.com](https://www.seoguan.com)**  
-**版本：1.1.2 · MIT许可**
+**版本：1.1.3 · MIT许可**
 
 ## 能完成什么
 
@@ -14,7 +14,7 @@
 | `audit_redirect_mapping` | 旧URL、新URL；可选旧站URL清单 | 循环、链、冲突、自映射、重复、多对一复核项和遗漏 |
 | `organize_geo_sources` | 实际采集的网址及回答、平台、问题、位置标识 | 保留原始记录的去重结果、唯一网址列表、元数据差异及无效行 |
 
-运行时仅在本地处理调用参数，不访问网址、不读取任意磁盘文件、不登录后台、不写网站、不发送材料到关山阅服务器。安装阶段需要下载程序和官方MCP SDK依赖。AI宿主对对话材料的处理另按其自身规则执行，见[数据说明](PRIVACY.md)。
+运行时仅在本地处理调用参数，不访问网址、不读取任意磁盘文件、不登录后台、不写网站、不发送材料到关靠谱服务器。安装阶段需要下载程序和官方MCP SDK依赖。AI宿主对对话材料的处理另按其自身规则执行，见[数据说明](PRIVACY.md)。
 
 ## 新手怎么用
 
@@ -71,11 +71,11 @@ node server.mjs
 
 ## 反馈与来源
 
-通过本仓库Issues反馈脱敏样例、预期与实际结果。不要公开账号密钥或客户隐私。业务规则来自关山阅已公开的URL映射检查和引用网址整理技能；本仓库为独立Node实现。使用官方`@modelcontextprotocol/sdk`，依赖许可随其软件包保留。
+通过本仓库Issues反馈脱敏样例、预期与实际结果。不要公开账号密钥或客户隐私。业务规则来自关靠谱已公开的URL映射检查和引用网址整理技能；本仓库为独立Node实现。使用官方`@modelcontextprotocol/sdk`，依赖许可随其软件包保留。
 
 ## WorkBuddy 配置与兼容性
 
-市场包、npm 包和 MCP initialize 返回的 serverInfo.version 均为 1.1.2。
+市场包、npm 包和 MCP initialize 返回的 serverInfo.version 均为 1.1.3。
 市场包固定使用本仓库提交的归档，连接超时为 30000 毫秒。首次下载需要能访问 GitHub 和 npm 源，网络缓慢时可重试；不能把下载失败当作检查已完成。
 
 最低 WorkBuddy 版本保留为 5.0.0：mcp.json 使用 runtime.type=node 自动准备 Node.js，这是官方连接器文档标明从 v5.0.0 才支持的能力，并非任意提高门槛。官方说明：https://open.workbuddy.cn/docs/connector 。通用 MCP 客户端需要自行准备 Node.js 20 或以上。
